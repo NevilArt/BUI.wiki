@@ -16,5 +16,4 @@ How to use
 * But installing this add-on let you use the python library in your scripts.
 * from bui import *
 * List of [Widgets](https://github.com/NevilArt/BUI/wiki/List-of-Widgets) you can import from bui
-* Sample Code for test here
-
+* Here is a [Sample](https://github.com/NevilArt/BUI/wiki/Sample)
