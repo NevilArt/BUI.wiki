@@ -15,4 +15,4 @@ Note: Under Construction Not Ready to Use yet.
       This add-on doing nothing by itself but let you create interface for your own add-ons.
       But installing this add-on let you use the python library in your scripts.
       from bui import *
-
+      [List of Widgets you can import from bui](https://github.com/NevilArt/BUI/wiki/List-of-Widgets)
