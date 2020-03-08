@@ -16,3 +16,4 @@ Note: Under Construction Not Ready to Use yet.
       But installing this add-on let you use the python library in your scripts.
       from bui import *
       List of Widgets you can import from bui
+[Widgets](https://github.com/NevilArt/BUI/wiki/List-of-Widgets)
