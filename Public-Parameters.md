@@ -21,8 +21,6 @@ Control
 
 * offset
   * Vector2 Value
-* fit
-  * Edge class Boolean Value (up, down, left, right)
 * align
   * Align class Boolean Value (up, down, left, right, center)
 * border
