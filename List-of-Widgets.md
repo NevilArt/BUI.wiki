@@ -1,5 +1,5 @@
 Main Controller
-* [Dialog](https://github.com/NevilArt/BUI/wiki/Dialog)
+* Dialog
 
 Sub Controllers
 * Box(empty)
