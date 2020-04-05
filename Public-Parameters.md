@@ -29,16 +29,21 @@ Control
 Flags (all flags are Boolean Vlaue)
 * enabled
 * moveable
-* ignorborder
-* ignorechildren
+* touchable
+* visible
 
 Funcions (function handler holders)
 
-* onclick
-* ondoubleclicked
-* onrightclicked
-* onpushed
-* onreleased
-* ondrag
+* onupdate
 * onmove
-
+* onclick
+* ondoubleclick
+* onpush
+* onrelease
+* ondrag
+* onrightpush
+* onrightrelease
+* onrightclick
+* onmiddlepush
+* onmiddlerelease
+* onmiddleclick
