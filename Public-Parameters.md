@@ -32,7 +32,7 @@ Flags (all flags are Boolean Vlaue)
 * touchable
 * visible
 
-Funcions (function handler holders)
+Funcions (Reserved for user)
 
 * onupdate
 * onmove
